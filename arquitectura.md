@@ -1,1 +1,2 @@
-#arquitectura
+# arquitectura
+aca se se arquitectea
